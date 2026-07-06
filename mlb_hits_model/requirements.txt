@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+sqlalchemy
+psycopg2-binary
+requests
+python-dotenv
+statsmodels
+fastapi
+uvicorn
+pybaseball
